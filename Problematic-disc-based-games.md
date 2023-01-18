@@ -10,7 +10,6 @@ Arthur and the Revenge of Maltazard | Black screen on NTSC console. | Currently 
 Hollywood Squares | Black screen on PAL console. |  Currently you have 2 options: (1) Use wiiflow-mod r216 with full nand emulation (2) Use neek2o r76+
 My Fitness Coach: Club (A.K.A. Fit in Six) | The webcam doesn't work. | Use base 58 and launch the game through DVD or SD card.
 Racket Sports Party | The webcam doesn't work. | Use base 58 and launch the game through DVD or SD card.
-The Adventures of Tintin | Freeze at the end of level due to anti piracy protection. This is a loader issue. There's nothing we can do on cios side to make it work. | Use Sneek.
 The Amazing Race | Black screen on PAL console. | Currently you have 2 options: (1) Use wiiflow-mod r216 with full nand emulation (2) Use neek2o r76+
 Tony Hawk: Shred | The board controller doens't work. | It might work through DVD or SD card with d2x v8. It works for sure through USB with Hermes cios. Also it has been confirmed working with d2x v9 through USB.
 U-Sing 2 | The game stutters as hell while singing. | It works perfectly through DVD or SD card with d2x v8. It works for sure through USB with Hermes cios. Also it has been confirmed working through USB with d2x v9.
